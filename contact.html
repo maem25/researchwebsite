@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+
+    <title>Contact Us</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <div class="topbar">
+    <a href="index.html">Home</a>
+    <a href="research.html">Research</a>
+    <a href="team.html">The team</a>
+    <a class="active" href="contact.html">Contact us</a>
+  </div>
+  <body>
+  <div class="contactustext">
+  <p style="font-family: fantasy"><h1><b>CONTACT US</b></h1></p>
+  <div class="contactbox">
+  <a href="mailto:alhussien@albany.edu">Send us an email here</a> or at alhussien@albany.edu<br><br>
+  Our on campus location is
+  <b><a href="https://www.albany.edu/campus-maps-and-directions">ETEC 310.</a></b></div><br><br>
+  Have any other questions? Send us a message!</div><br>
+  <div class="contactform">
+    <form id="contactus" method="POST">
+      <label for="fullname" placeholder="Your name...">Name:</label><br />
+      <input type="text" id="fullname" name="fullname" /><br />
+      <label for="email" placeholder="Your email...">Email:</label><br />
+      <input type="text" id="email" name="email" required><br /><br />
+      <textarea
+        id="sentmessage"
+        name="sentmessage"
+        rows="4"
+        cols="50"
+        placeholder="Your message..." required
+      ></textarea
+      ><br />
+      <input onclick="submitFunction()" type="submit" id="submitbutton" value="Submit" />
+      <script>
+  function submitFunction() {
+    alert("Submitted!");
+  }
+</script>
+    </form>
+  </div>
+  <img class="damien" src="images/damien.webp" alt="Damien, the UAlbany mascot.">
+  </body>
+</html>

@@ -1,0 +1,290 @@
+h1 {
+  text-decoration: underline;
+}
+body {
+  background-color: rgb(229, 225, 231);
+  font-family: fantasy;
+}
+
+.hidden {
+    opacity: 0;
+    
+}
+
+.fadein {
+    opacity: 1;
+    transition: opacity 1.5s ease-in;
+}
+
+.topbar {
+  display: flex;
+  justify-content: center;
+  height: auto;
+  width: 100%;
+  position: relative;
+  background-color: rgb(97, 54, 162);
+  overflow: hidden;
+  padding: 0;
+}
+
+.topbar a {
+  width: 150px;
+  height: 30px;
+  float: left;
+  text-align: center;
+  font-size: 20px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: bold;
+  text-transform: uppercase;
+  text-decoration: none;
+  box-sizing: border-box;
+  color: rgb(255, 196, 0);
+  border: rgb(255, 196, 0);
+  padding: 50px, 30px, 30px;
+}
+
+.topbar a.active {
+  color: rgb(97, 54, 162);
+  background-color: rgb(255, 196, 0);
+}
+
+.homeheader {
+  text-align: center;
+}
+.homeheader h1 {
+  background-color: rgb(97, 54, 162);
+  color: rgb(255, 196, 0);
+  font-family: Fantasy;
+  font-size: 70px;
+  text-decoration: none;
+  position: relative;
+  top: -50px;
+}
+
+.homeimg {
+  position: relative;
+  top: -95px;
+}
+
+.homeimg img {
+  width: 100%;
+  height: auto;
+  opacity: 70%;
+}
+
+.homeimg p {
+  text-align: right;
+}
+
+.robustness {
+  background-color: rgb(97, 54, 162);
+  color: rgb(255, 196, 0);
+  position: absolute;
+  top: 150px;
+  left: 50px;
+  padding-left: 10px;
+  padding-right: 10px;
+  font-family: "Courier New", Courier, monospace;
+  font-size: 70px;
+}
+
+.contactustext {
+  text-align: center;
+}
+
+.missiontext {
+  position: absolute;
+  top: 300px;
+  left: 900px;
+  width: 500px;
+  background-color: rgb(97, 54, 162);
+  color: rgb(255, 196, 0);
+  padding-left: 10px;
+  padding-right: 10px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  font-family: fantasy;
+  font-size: 30px;
+}
+
+.contactustext h1 {
+  background-color: rgb(97, 54, 162);
+  color: rgb(255, 196, 0);
+  font-family: Fantasy;
+  font-size: 70px;
+  text-decoration: none;
+  position: relative;
+  top: -50px;
+}
+
+.contactform {
+  /*min-height: 100vh; /* minimum height = screen height */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-left: auto;
+  margin-right: auto;
+  width: 450px;
+  line-height: 30px;
+  padding-bottom: 10px;
+  background-color: rgb(97, 54, 162);
+  padding-top: 10px;
+  color: white;
+
+  input {
+    border: 0;
+    outline: 0;
+    height: 20px;
+    width: 400px;
+    padding: 5px;
+  }
+  input[type="submit"] {
+    padding: 0;
+    line-height: 0px;
+    background: rgb(255, 196, 0);
+    border: 0 none;
+    font-size: 20px;
+    cursor: pointer;
+    -webkit-border-radius: 5px;
+    border-radius: 5px;
+    color: rgb(97, 54, 162);
+    width: 200px;
+  }
+
+  input[id="submitbutton"]:hover {
+    background-color: white;
+  }
+
+  input[name="textmessage"] {
+    height: 100px;
+    border: 0 none;
+    -webkit-border-radius: 5px;
+    border-radius: 5px;
+  }
+  textarea {
+    height: 100px;
+    border: 0 none;
+    -webkit-border-radius: 5px;
+    border-radius: 5px;
+    width: 400px;
+  }
+}
+
+.teamheader {
+  text-align: center;
+}
+
+.teamheader h1 {
+  background-color: rgb(97, 54, 162);
+  color: rgb(255, 196, 0);
+  font-family: Fantasy;
+  font-size: 70px;
+  text-decoration: none;
+  position: relative;
+  top: -50px;
+}
+
+.theteam {
+  top: -50px;
+  display: grid;
+  padding: 2rem;
+  grid-template-columns: 300px 1fr;
+  gap: 1rem;
+  align-items: center;
+  max-width: 800px;
+  margin: 0 auto;
+  font: 500 100%/1.5 system-ui;
+}
+
+.theteam img {
+  max-width: 100%;
+  height: auto;
+}
+
+.theteam b {
+  font-size: 35px;
+  color: rgb(97, 54, 162);
+}
+
+.theteam p {
+  font-size: 20px;
+}
+
+.potentialpartners {
+  text-align: center;
+  align-items: center;
+}
+
+.potentialpartners h1 {
+  color: rgb(97, 54, 162);
+  font-family: fantasy;
+  text-decoration: none;
+  font-size: 40px;
+}
+
+.three-column-table {
+  margin-left: auto;
+  margin-right: auto;
+  width: 80%;
+  border-collapse: collapse;
+}
+
+.three-column-table th,
+.three-column-table td {
+  border: 2px solid black;
+  padding: 8px;
+  width: 33.33%;
+  text-align: left;
+  font-family: fantasy;
+}
+
+.three-column-table th {
+  background-color: rgb(97, 54, 162);
+  color: rgb(255, 196, 0);
+  font-family: fantasy;
+}
+
+.three-column-table td {
+  vertical-align: top;
+}
+
+.researchfocus {
+  text-align: center;
+}
+
+.researchfocus img {
+    display: block;
+    margin: auto;
+    width: 30%;
+}
+
+.researchfocus li {
+  text-align: left;
+  width: 37%;
+  margin-left: auto;
+  margin-right: auto;
+  list-style-position: inside;
+}
+
+.researchfocus h1 {
+  color: rgb(97, 54, 162);
+  font-family: fantasy;
+  text-decoration: none;
+  font-size: 40px;
+}
+
+.contactbox {
+    text-align: center;
+    margin: auto;
+    border: 2px solid rgb(97, 54, 162);
+    width: 350px;
+    padding: 10px;
+
+}
+
+.damien {
+    width: 10%;
+    position: absolute;
+    right: 500px;
+    top: 600px;
+}
